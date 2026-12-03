@@ -1,11 +1,112 @@
 # Filmica
 
-[**Download Filmica for Android**](https://github.com/nuralamin12/Filmica/releases/download/v1.1.1/Filmica-1.1.1-Android9plus.apk)
+<p align="center">
+  <picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/filmica-hero.png">
+  <img src="assets/filmica-hero.gif" alt="Filmica — Your lens. Your film. Your frame. Cream and olive wordmark beside a vintage outlined camera with a slowly rotating lens." width="1000">
+  </picture>
+</p>
 
-Android 9 or later. Current version: **1.1.1**.
+<p align="center">
+  <strong>Film-inspired photography, from the first preview to the final frame.</strong><br>
+  A camera, film library and original-preserving editor for Android.
+</p>
 
-Already installed? Open **Settings → App Updates → Check for Updates** in Filmica, then download and approve installation.
+<p align="center">
+  <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.1.2/Filmica-1.1.2-Android9plus.apk"><img src="assets/download-android.svg" alt="Download Filmica 1.1.2 stable for Android" width="331" height="51"></a>
+  &nbsp;
+  <a href="https://github.com/nuralamin12/Filmica/releases/tag/v1.1.2"><img src="assets/release-notes.svg" alt="Read what’s new in Filmica 1.1.2" width="240" height="51"></a>
+</p>
 
-[All APK releases](https://github.com/nuralamin12/Filmica/releases)
+<p align="center">
+  <strong>Stable 1.1.2</strong> · Android 9+ · APK · ARM64 / ARMv7 / x86_64<br>
+  <a href="https://github.com/nuralamin12/Filmica/releases">All releases</a> · <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.1.2/SHA256SUMS">Verify your download</a> · <a href="docs/how-filmica-works.md">Inside the engine</a>
+</p>
 
-Install updates over your existing compatible Filmica installation to keep your photographs and settings.
+---
+
+## Choose the feeling before you press the shutter
+
+See your selected film look in the viewfinder. Capture a native camera photograph, keep the original, and save a separate Filmica version. Come back later to compare the two or build a new edit from the original.
+
+<p align="center">
+  <img src="assets/filmica-features.svg" alt="54 adapted film profiles, live film viewfinder, original capture preserved, Android 9 and later" width="1000">
+</p>
+
+| Make the photograph yours | What you can do |
+| --- | --- |
+| **Film** | Choose from 54 adapted film-stock profiles plus Filmica’s own Classic Chrome-inspired recipe. Long-press your favourites to bring them to the front of the film strip. |
+| **Camera** | Pinch or dial to zoom, switch supported physical lenses, tap to focus, and use flash, a timer or the volume-key shutter. Pro controls use the capabilities your camera actually exposes. |
+| **Texture** | Adjust grain and dust. Choose Off, Auto or Custom light leaks; Auto chooses once per capture and remembers that photograph’s effect. |
+| **Frame** | Compose with aspect ratios and grids, then choose a border and optional watermark. Photo crop and outer border proportions are independent. |
+| **Gallery** | Swipe photographs, compare Original and Film, organise albums and favourites, and save edits as new copies. |
+| **Video** | Record with supported film processing, resolutions, frame rates and stabilization. Availability varies by lens, device and recording configuration. |
+
+## How Filmica works
+
+The live viewfinder and the saved photograph are **separate pipelines**. Filmica saves the camera’s native JPEG first, then processes a copy using the selected film profile and creative settings. The original remains available for comparison and future edits.
+
+<p align="center">
+  <a href="docs/how-filmica-works.md"><img src="assets/filmica-engine.svg" alt="Filmica engine diagram: camera and native ISP feed a live OpenGL film preview and native JPEG capture. The original is preserved; a copy receives the film profile, optional textures and framing. Original and processed photographs meet in the Gallery, where edits export new copies." width="1000"></a>
+</p>
+
+[Read the engine walkthrough →](docs/how-filmica-works.md)
+
+## Filmica, a basic colour filter and a stock camera
+
+| | A basic colour filter | Your phone’s stock camera | Filmica |
+| --- | --- | --- | --- |
+| **Main job** | Change the appearance of an image. | Use the manufacturer’s capture and computational-photography pipeline. | Combine camera controls, a live film look and an original-preserving editing workflow. |
+| **Colour** | Often adjusts tint, contrast or saturation; some filters also use advanced colour tables. | Uses the manufacturer’s colour and tone processing. | Applies adapted film profiles through a 3D colour table, or Filmica’s own colour recipe. |
+| **Texture and framing** | Depends on the editor or preset. | Depends on the manufacturer and camera mode. | Separate grain, dust, light-leak, crop, border and watermark controls. |
+| **Editing the original** | Depends on the app’s saving behaviour. | Depends on the app and capture format. | Keeps the native original and renders film/edited versions as separate copies. |
+| **Hardware access** | Usually relies on an existing photograph. | May have exclusive access to vendor HDR, night modes and camera modules. | Uses the camera features Android exposes to third-party apps. |
+
+**A 3D colour table is not exclusive to Filmica.** The difference is how Filmica brings the film look, camera interaction, textures, framing and original-based editing together. It does not turn a digital sensor into physical film or promise the same results as a manufacturer’s stock-camera processing.
+
+## What’s new in 1.1.2
+
+- Camera choice, flash, per-camera zoom and exposure survive Gallery navigation and app restarts.
+- Settings is organised into **Camera**, **Appearance & Editing**, and **App & General**.
+- Gallery photo and tab transitions retain visual continuity and scroll positions; hold a bottom tab for album shortcuts.
+- Compatible lens changes reuse the renderer. Supported logical-camera zoom stays on one session, with a labelled last-frame fallback when a physical switch is necessary.
+- Light leaks have clear **Off / Auto / Custom** controls.
+- A short Filmica logo-to-camera opening animation and an outlined Settings camera keep the existing cream-and-olive identity.
+
+<details>
+<summary>Watch the opening animation</summary>
+<p align="center">
+  <img src="assets/filmica-intro.gif" alt="The Filmica wordmark gently recedes and crossfades into the outlined vintage camera. No viewfinder or phone interface is shown." width="240">
+</p>
+</details>
+
+## Install or update
+
+1. Use the **Download Filmica** button above to get the latest stable APK.
+2. Open the APK and approve Android’s installation prompt. If requested, allow installation from the app opening the file.
+3. For future updates, open **Settings → App & General → App Updates → Check for Updates** inside Filmica.
+
+Install updates over your existing compatible Filmica installation to retain your photographs and settings. Android may still require installation approval. Download the **APK** from Releases; GitHub’s “Source code” archives contain this public download page and artwork, not the camera app.
+
+## Device support
+
+Android **9 or later**. Android 10–16 have emulator regression coverage; physical camera checks for this update used the **Vivo X200 Pro**. Other phones need their own camera verification.
+
+Lenses, ISO/shutter/focus controls, stabilization, video resolutions and frame rates depend on what the active camera and encoder expose. Some OEM lens switches still require a session handover. Filmica does not advertise universal 4K/60 support or claim access to every stock-camera feature.
+
+<details>
+<summary>Film sources, names and licences</summary>
+
+Filmica’s adapted profiles come from [SpektraLab-Android](https://github.com/SAINTTaiYi/SpektraLab-Android), based on [SpektraLab](https://github.com/JamesQiu2005/SpektraLab), with film profiles from [Fotufilm](https://fotufilm.com) and [spektrafilm](https://github.com/andreavolpato/spektrafilm). The adapted tables are SDR sRGB colour responses with fixed exposure and print settings; they do not reproduce every spatial or image-adaptive stage of those upstream engines.
+
+Profile adaptations retain their CC BY-SA 4.0 terms. Full notices and adaptation records are bundled in Filmica under **Film sources & licences**. Film and manufacturer names remain their owners’ trademarks; names identify inspiration and do not imply endorsement.
+
+</details>
+
+---
+
+<p align="center">
+  <img src="assets/filmica-wordmark.png" alt="Filmica" width="140"><br>
+  <sub>Your lens. Your film. Your frame.</sub><br>
+  <sub>Official APK downloads and artwork. Application source remains private.</sub>
+</p>

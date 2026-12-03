@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="414" height="64" viewBox="0 0 414 64" role="img" aria-labelledby="title desc">
+<title id="title">Download Filmica · Android</title><desc id="desc"></desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#A5AB9C" stroke-width="1.5"/></marker></defs>
+<rect x="1" y="1" width="412" height="62" rx="9" fill="#D3DB90" stroke="#D3DB90"/>
+<path d="M31 17 V38 M23 30 L31 38 L39 30 M21 43 V47 H41 V43" fill="none" stroke="#111610" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60" y="39" fill="#111610" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="600" text-anchor="start">Download Filmica · Android</text>
+</svg>

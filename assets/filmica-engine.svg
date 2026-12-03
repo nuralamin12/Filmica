@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="980" viewBox="0 0 1280 980" role="img" aria-labelledby="title desc">
+<title id="title">How Filmica works</title><desc id="desc">The phone camera and native ISP feed a live GPU film preview and native JPEG capture. The original is kept; a copy receives the film profile, optional textures and framing before export and original-based editing.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#A5AB9C" stroke-width="1.5"/></marker></defs>
+<rect width="1280" height="980" rx="16" fill="#111610"/>
+<text x="64" y="63" fill="#D3DB90" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="600" text-anchor="start">FROM SENSOR TO PHOTOGRAPH</text>
+<text x="64" y="116" fill="#EFEFE4" font-family="Arial,Helvetica,sans-serif" font-size="40" font-weight="500" text-anchor="start">The Filmica pipeline</text>
+<rect x="344" y="160" width="592" height="100" rx="12" fill="#192017" stroke="#343C30"/>
+<text x="640" y="203" fill="#EFEFE4" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="600" text-anchor="middle">Phone camera + native ISP</text>
+<text x="640" y="236" fill="#A5AB9C" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" text-anchor="middle">Real lens, sensor and device image processing</text>
+<path d="M640 260 V294 H304 V326 M640 294 H976 V326" fill="none" stroke="#A5AB9C" stroke-width="2"/>
+<path d="M304 315 V330" fill="none" stroke="#A5AB9C" stroke-width="2"/><polyline points="300.0,322.0 304.0,330.0 308.0,322.0" fill="none" stroke="#A5AB9C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M976 315 V330" fill="none" stroke="#A5AB9C" stroke-width="2"/><polyline points="972.0,322.0 976.0,330.0 980.0,322.0" fill="none" stroke="#A5AB9C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="64" y="336" width="480" height="116" rx="12" fill="#192017" stroke="#343C30"/>
+<text x="94" y="374" fill="#D3DB90" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" text-anchor="start">LIVE PREVIEW</text>
+<text x="94" y="408" fill="#EFEFE4" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="500" text-anchor="start">See the film look before capture</text>
+<text x="94" y="435" fill="#A5AB9C" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="start">CameraX frames → OpenGL ES → viewfinder</text>
+<rect x="736" y="336" width="480" height="116" rx="12" fill="#192017" stroke="#343C30"/>
+<text x="766" y="374" fill="#D3DB90" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" text-anchor="start">STILL CAPTURE</text>
+<text x="766" y="408" fill="#EFEFE4" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="500" text-anchor="start">Native-resolution camera JPEG</text>
+<text x="766" y="435" fill="#A5AB9C" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="start">A still photograph, not a saved preview frame</text>
+<path d="M976 452 V510" fill="none" stroke="#A5AB9C" stroke-width="2"/><polyline points="972.0,502.0 976.0,510.0 980.0,502.0" fill="none" stroke="#A5AB9C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="736" y="520" width="480" height="122" rx="12" fill="#192017" stroke="#D3DB90"/>
+<text x="766" y="557" fill="#D3DB90" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" text-anchor="start">ORIGINAL PRESERVED</text>
+<text x="766" y="593" fill="#EFEFE4" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="500" text-anchor="start">Keep the untouched capture</text>
+<text x="766" y="621" fill="#A5AB9C" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="start">Retain the original photograph + capture metadata</text>
+<path d="M736 579 H552" fill="none" stroke="#A5AB9C" stroke-width="2"/><polyline points="560.0,575.0 552.0,579.0 560.0,583.0" fill="none" stroke="#A5AB9C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="640" y="557" fill="#A5AB9C" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" text-anchor="middle">process a copy</text>
+<rect x="64" y="520" width="480" height="166" rx="12" fill="#192017" stroke="#343C30"/>
+<text x="94" y="557" fill="#D3DB90" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" text-anchor="start">FILM RENDERER</text>
+<text x="94" y="594" fill="#EFEFE4" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="500" text-anchor="start">The selected film profile</text>
+<text x="94" y="624" fill="#A5AB9C" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="start">33³ colour table + optional grain, dust and leaks</text>
+<text x="94" y="653" fill="#A5AB9C" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="start">Selected crop, border and watermark</text>
+<path d="M304 686 V754" fill="none" stroke="#A5AB9C" stroke-width="2"/><polyline points="300.0,746.0 304.0,754.0 308.0,746.0" fill="none" stroke="#A5AB9C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="64" y="764" width="480" height="112" rx="12" fill="#192017" stroke="#343C30"/>
+<text x="94" y="803" fill="#D3DB90" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" text-anchor="start">FILM JPEG</text>
+<text x="94" y="840" fill="#EFEFE4" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="500" text-anchor="start">Save a separate processed photograph</text>
+<path d="M976 642 V754" fill="none" stroke="#A5AB9C" stroke-width="2"/><polyline points="972.0,746.0 976.0,754.0 980.0,746.0" fill="none" stroke="#A5AB9C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="736" y="764" width="480" height="112" rx="12" fill="#192017" stroke="#343C30"/>
+<text x="766" y="803" fill="#D3DB90" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" text-anchor="start">GALLERY + EDITOR</text>
+<text x="766" y="840" fill="#EFEFE4" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="500" text-anchor="start">Compare, edit and export new copies</text>
+<path d="M544 820 H726" fill="none" stroke="#A5AB9C" stroke-width="2"/><polyline points="718.0,816.0 726.0,820.0 718.0,824.0" fill="none" stroke="#A5AB9C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="640" y="920" fill="#A5AB9C" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="middle">Same selected film profile. Separate preview and still-image pipelines.</text>
+<text x="640" y="949" fill="#A5AB9C" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="middle">Camera processing, sensor resolution and available controls depend on the device.</text>
+</svg>
