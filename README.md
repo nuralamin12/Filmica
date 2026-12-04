@@ -108,5 +108,6 @@ Profile adaptations retain their CC BY-SA 4.0 terms. Full notices and adaptation
 <p align="center">
   <img src="assets/filmica-wordmark.png" alt="Filmica" width="140"><br>
   <sub>Your lens. Your film. Your frame.</sub><br>
-  <sub>Official APK downloads and artwork. Application source remains private.</sub>
+  <sub>Official APK downloads and artwork. Application source remains private.</sub><br>
+  <sub><a href="PRIVACY_POLICY.md">Privacy policy</a></sub>
 </p>
