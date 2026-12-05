@@ -13,14 +13,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.1.2/Filmica-1.1.2-Android9plus.apk"><img src="assets/download-android.svg" alt="Download Filmica 1.1.2 stable for Android" width="331" height="51"></a>
+  <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.1.3/Filmica-1.1.3-Android9plus.apk"><img src="assets/download-android.svg" alt="Download Filmica 1.1.3 stable for Android" width="331" height="51"></a>
   &nbsp;
-  <a href="https://github.com/nuralamin12/Filmica/releases/tag/v1.1.2"><img src="assets/release-notes.svg" alt="Read what’s new in Filmica 1.1.2" width="240" height="51"></a>
+  <a href="https://github.com/nuralamin12/Filmica/releases/tag/v1.1.3"><img src="assets/release-notes.svg" alt="Read what’s new in Filmica 1.1.3" width="240" height="51"></a>
 </p>
 
 <p align="center">
-  <strong>Stable 1.1.2</strong> · Android 9+ · APK · ARM64 / ARMv7 / x86_64<br>
-  <a href="https://github.com/nuralamin12/Filmica/releases">All releases</a> · <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.1.2/SHA256SUMS">Verify your download</a> · <a href="docs/how-filmica-works.md">Inside the engine</a>
+  <strong>Stable 1.1.3</strong> · Android 9+ · APK · ARM64 / ARMv7 / x86_64<br>
+  <a href="https://github.com/nuralamin12/Filmica/releases">All releases</a> · <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.1.3/SHA256SUMS">Verify your download</a> · <a href="docs/how-filmica-works.md">Inside the engine</a>
 </p>
 
 ---
@@ -64,14 +64,14 @@ The live viewfinder and the saved photograph are **separate pipelines**. Filmica
 
 **A 3D colour table is not exclusive to Filmica.** The difference is how Filmica brings the film look, camera interaction, textures, framing and original-based editing together. It does not turn a digital sensor into physical film or promise the same results as a manufacturer’s stock-camera processing.
 
-## What’s new in 1.1.2
+## What’s new in 1.1.3
 
-- Camera choice, flash, per-camera zoom and exposure survive Gallery navigation and app restarts.
-- Settings is organised into **Camera**, **Appearance & Editing**, and **App & General**.
-- Gallery photo and tab transitions retain visual continuity and scroll positions; hold a bottom tab for album shortcuts.
-- Compatible lens changes reuse the renderer. Supported logical-camera zoom stays on one session, with a labelled last-frame fallback when a physical switch is necessary.
-- Light leaks have clear **Off / Auto / Custom** controls.
-- A short Filmica logo-to-camera opening animation and an outlined Settings camera keep the existing cream-and-olive identity.
+- Native originals save first; film processing continues in a bounded background queue so the next capture can start sooner.
+- Pro controls have clearer spacing, real focus/exposure locking, vertical exposure adjustment, and tap-or-hold EV buttons.
+- The editor accelerates film and colour previews on the GPU, with coloured adjustment tracks and Film as the first tool.
+- Gallery includes accessible device photos and videos, albums, favourites, and edits exported as separate copies.
+- The film carousel snaps the selected film to the centre. Camera, Gallery and Settings navigation retain the current session; a fresh app session starts with the default camera controls.
+- The original centred film-reel processing animation, shutter design and Filmica colour palette are preserved.
 
 <details>
 <summary>Watch the opening animation</summary>
