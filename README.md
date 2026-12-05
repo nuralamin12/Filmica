@@ -13,14 +13,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.1.4/Filmica-1.1.4-Android9plus.apk"><img src="assets/download-android.svg" alt="Download Filmica 1.1.4 stable for Android" width="331" height="51"></a>
+  <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.1.5/Filmica-1.1.5-Android9plus.apk"><img src="assets/download-android.svg" alt="Download Filmica 1.1.5 for Android" width="331" height="51"></a>
   &nbsp;
-  <a href="https://github.com/nuralamin12/Filmica/releases/tag/v1.1.4"><img src="assets/release-notes-1.1.4.svg" alt="Read what’s new in Filmica 1.1.4" width="240" height="51"></a>
+  <a href="https://github.com/nuralamin12/Filmica/releases/tag/v1.1.5"><img src="assets/release-notes-1.1.5.svg" alt="Read what’s new in Filmica 1.1.5" width="240" height="51"></a>
 </p>
 
 <p align="center">
-  <strong>Stable 1.1.4</strong> · Android 9+ · APK · ARM64 / ARMv7 / x86_64<br>
-  <a href="https://github.com/nuralamin12/Filmica/releases">All releases</a> · <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.1.4/SHA256SUMS">Verify your download</a> · <a href="docs/how-filmica-works.md">Inside the engine</a>
+  <strong>Stable 1.1.5</strong> · Android 9+ · APK · ARM64 / ARMv7 / x86_64<br>
+  <a href="https://github.com/nuralamin12/Filmica/releases">All releases</a> · <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.1.5/SHA256SUMS">Verify your download</a> · <a href="docs/how-filmica-works.md">Inside the engine</a>
 </p>
 
 ---
@@ -64,13 +64,23 @@ The live viewfinder and the saved photograph are **separate pipelines**. Filmica
 
 **A 3D colour table is not exclusive to Filmica.** The difference is how Filmica brings the film look, camera interaction, textures, framing and original-based editing together. It does not turn a digital sensor into physical film or promise the same results as a manufacturer’s stock-camera processing.
 
-## What’s new in 1.1.4
+## What’s new in 1.1.5
+
+- Continuous film-carousel scaling, center snapping and selection highlighting, with synchronized selection ticks and snap confirmation.
+- Cached film lookup preparation and GPU textures; changing film no longer sends unnecessary camera zoom requests.
+- Editor tone curves, eight-channel colour controls and finer grain/dust adjustments; imported photographs keep their original capture information and receive a separate import-order timestamp.
+- Original-first capture with background film processing, plus camera/lens/encoder-aware video choices and exported frame-rate validation.
+- In-app update checks continue using direct GitHub release downloads, avoiding the shared REST API quota.
+
+**Known limitations:** Pixel 5 can still stutter with the live preview running. Filtered 4K60 failed frame-rate validation on the tested Pixel 5; Original video is the tested 4K60 path. A Pixel 5 AE/AF-lock check did not confirm focus lock. Full device/lens/FPS coverage and 120 Hz presentation are not claimed. [Read the release notes before updating →](https://github.com/nuralamin12/Filmica/releases/tag/v1.1.5)
+
+### Included from 1.1.4
 
 - Update checks read the latest stable release manifest directly, avoiding GitHub’s shared unauthenticated REST API quota.
 - Successful manual checks are cached briefly; genuine download-server throttling still respects its retry time.
 - Existing API-limit cooldowns no longer block the new update endpoint. APK checksum, signing identity, package and version verification remain active.
 
-**If an older Filmica build cannot check for updates:** install 1.1.4 once using the download button. Future checks use the new update path. Install over the existing app to keep its data.
+**If an older Filmica build cannot check for updates:** install 1.1.5 once using the download button. Future checks use the new update path. Install over the existing app to keep its data.
 
 ### Included from 1.1.3
 
