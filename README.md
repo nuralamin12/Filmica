@@ -13,14 +13,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.1.3/Filmica-1.1.3-Android9plus.apk"><img src="assets/download-android.svg" alt="Download Filmica 1.1.3 stable for Android" width="331" height="51"></a>
+  <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.1.4/Filmica-1.1.4-Android9plus.apk"><img src="assets/download-android.svg" alt="Download Filmica 1.1.4 stable for Android" width="331" height="51"></a>
   &nbsp;
-  <a href="https://github.com/nuralamin12/Filmica/releases/tag/v1.1.3"><img src="assets/release-notes-1.1.3.svg" alt="Read what’s new in Filmica 1.1.3" width="240" height="51"></a>
+  <a href="https://github.com/nuralamin12/Filmica/releases/tag/v1.1.4"><img src="assets/release-notes-1.1.4.svg" alt="Read what’s new in Filmica 1.1.4" width="240" height="51"></a>
 </p>
 
 <p align="center">
-  <strong>Stable 1.1.3</strong> · Android 9+ · APK · ARM64 / ARMv7 / x86_64<br>
-  <a href="https://github.com/nuralamin12/Filmica/releases">All releases</a> · <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.1.3/SHA256SUMS">Verify your download</a> · <a href="docs/how-filmica-works.md">Inside the engine</a>
+  <strong>Stable 1.1.4</strong> · Android 9+ · APK · ARM64 / ARMv7 / x86_64<br>
+  <a href="https://github.com/nuralamin12/Filmica/releases">All releases</a> · <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.1.4/SHA256SUMS">Verify your download</a> · <a href="docs/how-filmica-works.md">Inside the engine</a>
 </p>
 
 ---
@@ -64,7 +64,15 @@ The live viewfinder and the saved photograph are **separate pipelines**. Filmica
 
 **A 3D colour table is not exclusive to Filmica.** The difference is how Filmica brings the film look, camera interaction, textures, framing and original-based editing together. It does not turn a digital sensor into physical film or promise the same results as a manufacturer’s stock-camera processing.
 
-## What’s new in 1.1.3
+## What’s new in 1.1.4
+
+- Update checks read the latest stable release manifest directly, avoiding GitHub’s shared unauthenticated REST API quota.
+- Successful manual checks are cached briefly; genuine download-server throttling still respects its retry time.
+- Existing API-limit cooldowns no longer block the new update endpoint. APK checksum, signing identity, package and version verification remain active.
+
+**If an older Filmica build cannot check for updates:** install 1.1.4 once using the download button. Future checks use the new update path. Install over the existing app to keep its data.
+
+### Included from 1.1.3
 
 - Native originals save first; film processing continues in a bounded background queue so the next capture can start sooner.
 - Pro controls have clearer spacing, real focus/exposure locking, vertical exposure adjustment, and tap-or-hold EV buttons.
