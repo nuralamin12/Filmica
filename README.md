@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.1.3/Filmica-1.1.3-Android9plus.apk"><img src="assets/download-android.svg" alt="Download Filmica 1.1.3 stable for Android" width="331" height="51"></a>
   &nbsp;
-  <a href="https://github.com/nuralamin12/Filmica/releases/tag/v1.1.3"><img src="assets/release-notes.svg" alt="Read what’s new in Filmica 1.1.3" width="240" height="51"></a>
+  <a href="https://github.com/nuralamin12/Filmica/releases/tag/v1.1.3"><img src="assets/release-notes.svg?v=1.1.3" alt="Read what’s new in Filmica 1.1.3" width="240" height="51"></a>
 </p>
 
 <p align="center">

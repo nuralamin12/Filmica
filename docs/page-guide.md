@@ -20,7 +20,7 @@ Brand colours: **Ink `#111610`**, **Cream `#EFEFE4`**, **Filmica Olive `#D3DB90`
 
 ## Download buttons and releases
 
-When publishing a new verified stable version, update the version text, primary APK URL, release-notes URL, checksum URL and “What’s new” section together. Update the release-notes button graphic if its displayed version changes. Keep the README’s direct APK link pointed at an existing release asset. The “All releases” link always opens the complete release list.
+When publishing a new verified stable version, update the version text, primary APK URL, release-notes URL, checksum URL and “What’s new” section together. Always update the release-notes button’s visible text and SVG title, regenerate its PNG copy, and set its README image URL to `assets/release-notes.svg?v=VERSION` using the same stable version. The version query refreshes GitHub’s cached artwork. Keep the README’s direct APK link pointed at an existing release asset. The “All releases” link always opens the complete release list.
 
 Mark the GitHub Release **Latest**, with **Pre-release unchecked**, only after validation. Upload the matching signed APK, `update.json` and `SHA256SUMS`. Filmica’s in-app updater reads the latest stable release; a prerelease is not offered there.
 
