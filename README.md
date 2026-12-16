@@ -13,14 +13,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.1.6/Filmica-1.1.6-Android9plus.apk"><img src="assets/download-android.svg" alt="Download Filmica 1.1.6 for Android" width="331" height="51"></a>
+  <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.3.4/Filmica-1.3.4-Android9plus.apk"><img src="assets/download-android.svg" alt="Download Filmica 1.3.4 for Android" width="331" height="51"></a>
   &nbsp;
-  <a href="https://github.com/nuralamin12/Filmica/releases/tag/v1.1.6"><img src="assets/release-notes-1.1.6.svg" alt="Read what’s new in Filmica 1.1.6" width="240" height="51"></a>
+  <a href="https://github.com/nuralamin12/Filmica/releases/tag/v1.3.4"><img src="assets/release-notes-1.3.4.svg" alt="Read what’s new in Filmica 1.3.4" width="240" height="51"></a>
 </p>
 
 <p align="center">
-  <strong>Stable 1.1.6</strong> · Android 9+ · APK · ARM64 / ARMv7 / x86_64<br>
-  <a href="https://github.com/nuralamin12/Filmica/releases">All releases</a> · <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.1.6/SHA256SUMS">Verify your download</a> · <a href="docs/how-filmica-works.md">Inside the engine</a>
+  <strong>Stable 1.3.4</strong> · Android 9+ · APK · ARM64 / ARMv7 / x86_64<br>
+  <a href="https://github.com/nuralamin12/Filmica/releases">All releases</a> · <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.3.4/SHA256SUMS">Verify your download</a> · <a href="docs/how-filmica-works.md">Inside the engine</a>
 </p>
 
 ---
@@ -64,7 +64,13 @@ The live viewfinder and the saved photograph are **separate pipelines**. Filmica
 
 **A 3D colour table is not exclusive to Filmica.** The difference is how Filmica brings the film look, camera interaction, textures, framing and original-based editing together. It does not turn a digital sensor into physical film or promise the same results as a manufacturer’s stock-camera processing.
 
-## What’s new in 1.1.6
+## What’s new in 1.3.4
+
+- Choose AMOLED for true black backgrounds in Settings → Appearance & Editing. It’s the default on fresh installs, and System, Light, and Dark are still available.
+- Tap the grid button to cycle through composition guides. Filmica remembers the last guide you selected.
+- Updated the camera toolbar icons, including a film canister in Photo and a cinema reel in Video. Resolution and frame rate appear in the top toolbar.
+
+## Included from 1.1.6
 
 - Rear-to-selfie video switching recovers from stabilization options unavailable on the new lens.
 - Video quality offers Native, 4K, 1080p and 720p where supported, with frame rate selected separately.
@@ -88,7 +94,7 @@ The live viewfinder and the saved photograph are **separate pipelines**. Filmica
 - Successful manual checks are cached briefly; genuine download-server throttling still respects its retry time.
 - Existing API-limit cooldowns no longer block the new update endpoint. APK checksum, signing identity, package and version verification remain active.
 
-**If an older Filmica build cannot check for updates:** install 1.1.6 once using the download button. Future checks use the new update path. Install over the existing app to keep its data.
+**If an older Filmica build cannot check for updates:** install the latest APK once using the download button. Future checks use the new update path. Install over the existing app to keep its data.
 
 ### Included from 1.1.3
 
