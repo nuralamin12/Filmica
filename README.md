@@ -13,14 +13,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.3.5/Filmica-1.3.5-Android9plus.apk"><img src="assets/download-android.svg" alt="Download Filmica 1.3.5 for Android" width="331" height="51"></a>
+  <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.4.2/Filmica-1.4.2-Android9plus.apk"><img src="assets/download-android.svg" alt="Download Filmica 1.4.2 for Android" width="331" height="51"></a>
   &nbsp;
-  <a href="https://github.com/nuralamin12/Filmica/releases/tag/v1.3.5"><img src="assets/release-notes-1.3.5.svg" alt="Read what’s new in Filmica 1.3.5" width="240" height="51"></a>
+  <a href="https://github.com/nuralamin12/Filmica/releases/tag/v1.4.2"><img src="assets/release-notes-1.4.2.svg" alt="Read what’s new in Filmica 1.4.2" width="240" height="51"></a>
 </p>
 
 <p align="center">
-  <strong>Stable 1.3.5</strong> · Android 9+ · APK · ARM64 / ARMv7 / x86_64<br>
-  <a href="https://github.com/nuralamin12/Filmica/releases">All releases</a> · <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.3.5/SHA256SUMS">Verify your download</a> · <a href="docs/how-filmica-works.md">Inside the engine</a>
+  <strong>Stable 1.4.2</strong> · Android 9+ · APK · ARM64 / ARMv7 / x86_64<br>
+  <a href="https://github.com/nuralamin12/Filmica/releases">All releases</a> · <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.4.2/SHA256SUMS">Verify your download</a> · <a href="docs/how-filmica-works.md">Inside the engine</a>
 </p>
 
 ---
@@ -64,7 +64,15 @@ The live viewfinder and the saved photograph are **separate pipelines**. Filmica
 
 **A 3D colour table is not exclusive to Filmica.** The difference is how Filmica brings the film look, camera interaction, textures, framing and original-based editing together. It does not turn a digital sensor into physical film or promise the same results as a manufacturer’s stock-camera processing.
 
-## What’s new in 1.3.5
+## What’s new in 1.4.2
+
+- The Sky control offers Off, Balanced and Rich, with smoother sky colour and fewer artefacts in faint blue gradients.
+- White balance offers Auto, scene presets, Kelvin and Tint. Filmica uses sensor controls when available and marks the software path otherwise.
+- Live preview, video film mode, saved film photographs and Gallery Editor share the updated colour handling.
+- A native film-rendering path improves processing performance on supported devices.
+- New Camera and Gallery Guides help you explore Filmica’s controls and editing tools.
+
+## Previously in 1.3.5
 
 - Available updates stand out in Settings, with a clear Update available button.
 - Release notes stay behind See what's new, keeping the installation controls visible.
