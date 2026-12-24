@@ -13,14 +13,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.4.2/Filmica-1.4.2-Android9plus.apk"><img src="assets/download-android.svg" alt="Download Filmica 1.4.2 for Android" width="331" height="51"></a>
+  <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.4.3/Filmica-1.4.3-Android9plus.apk"><img src="assets/download-android.svg" alt="Download Filmica 1.4.3 for Android" width="370" height="51"></a>
   &nbsp;
-  <a href="https://github.com/nuralamin12/Filmica/releases/tag/v1.4.2"><img src="assets/release-notes-1.4.2.svg" alt="Read what’s new in Filmica 1.4.2" width="240" height="51"></a>
+  <a href="https://github.com/nuralamin12/Filmica/releases/tag/v1.4.3"><img src="assets/release-notes-1.4.3.svg" alt="Read what’s new in Filmica 1.4.3" width="240" height="51"></a>
 </p>
 
 <p align="center">
-  <strong>Stable 1.4.2</strong> · Android 9+ · APK · ARM64 / ARMv7 / x86_64<br>
-  <a href="https://github.com/nuralamin12/Filmica/releases">All releases</a> · <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.4.2/SHA256SUMS">Verify your download</a> · <a href="docs/how-filmica-works.md">Inside the engine</a>
+  <strong>Stable 1.4.3</strong> · Android 9+ · APK · ARM64 / ARMv7 / x86_64 · Version code 45<br>
+  <a href="https://github.com/nuralamin12/Filmica/releases">All releases</a> · <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.4.3/SHA256SUMS">Verify your download</a> · <a href="docs/how-filmica-works.md">Inside the engine</a>
 </p>
 
 ---
@@ -64,7 +64,15 @@ The live viewfinder and the saved photograph are **separate pipelines**. Filmica
 
 **A 3D colour table is not exclusive to Filmica.** The difference is how Filmica brings the film look, camera interaction, textures, framing and original-based editing together. It does not turn a digital sensor into physical film or promise the same results as a manufacturer’s stock-camera processing.
 
-## What’s new in 1.4.2
+## What’s new in 1.4.3
+
+- **Reliable high-resolution editing & export:** fixed a false “Not enough memory” error that blocked large edits and PNG/JPEG exports (such as 50 MP photos) even on phones with plenty of free RAM.
+- **Automatic safe fallback:** Filmica always attempts full resolution first and only steps down cleanly if a genuine out-of-memory condition occurs — preserving your untouched original and removing raw byte-count error popups.
+- **Lower peak memory:** upright photographs (`orientation = 1`) are no longer duplicated unnecessarily in RAM during editing and export.
+- **Full-screen camera & refined controls:** clean full-screen viewfinder with hidden status bar (swipe down to peek), split P2 top toolbar with dead-centered zoom pill, and updated **C8** film-roll icon.
+- **12× faster native C film rendering:** optimized `libfilmica_render.so` cuts full-resolution capture processing down to under a second on supported devices.
+
+## Previously in 1.4.2
 
 - The Sky control offers Off, Balanced and Rich, with smoother sky colour and fewer artefacts in faint blue gradients.
 - White balance offers Auto, scene presets, Kelvin and Tint. Filmica uses sensor controls when available and marks the software path otherwise.
