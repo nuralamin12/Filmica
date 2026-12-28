@@ -13,14 +13,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.4.4/Filmica-1.4.4-Android9plus.apk"><img src="assets/download-android.svg" alt="Download Filmica 1.4.4 for Android" width="370" height="51"></a>
+  <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.4.5/Filmica-1.4.5-Android9plus.apk"><img src="assets/download-android.svg" alt="Download Filmica 1.4.5 for Android" width="370" height="51"></a>
   &nbsp;
-  <a href="https://github.com/nuralamin12/Filmica/releases/tag/v1.4.4"><img src="assets/release-notes-1.4.4.svg" alt="Read what’s new in Filmica 1.4.4" width="240" height="51"></a>
+  <a href="https://github.com/nuralamin12/Filmica/releases/tag/v1.4.5"><img src="assets/release-notes-1.4.5.svg" alt="Read what’s new in Filmica 1.4.5" width="240" height="51"></a>
 </p>
 
 <p align="center">
-  <strong>Stable 1.4.4</strong> · Android 9+ · APK · ARM64 / ARMv7 / x86_64 · Version code 46<br>
-  <a href="https://github.com/nuralamin12/Filmica/releases">All releases</a> · <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.4.4/SHA256SUMS">Verify your download</a> · <a href="docs/how-filmica-works.md">Inside the engine</a>
+  <strong>Stable 1.4.5</strong> · Android 9+ · APK · ARM64 / ARMv7 / x86_64 · Version code 47<br>
+  <a href="https://github.com/nuralamin12/Filmica/releases">All releases</a> · <a href="https://github.com/nuralamin12/Filmica/releases/download/v1.4.5/SHA256SUMS">Verify your download</a> · <a href="docs/how-filmica-works.md">Inside the engine</a>
 </p>
 
 ---
@@ -64,7 +64,15 @@ The live viewfinder and the saved photograph are **separate pipelines**. Filmica
 
 **A 3D colour table is not exclusive to Filmica.** The difference is how Filmica brings the film look, camera interaction, textures, framing and original-based editing together. It does not turn a digital sensor into physical film or promise the same results as a manufacturer’s stock-camera processing.
 
-## What’s new in 1.4.4
+## What’s new in 1.4.5
+
+- **Automatic animated tutorial on 1.4.5:** everyone installing or updating to **1.4.5** is greeted once by the upgraded interactive tutorial with a **Camera | Gallery & Editor** pill switcher (dismiss with Skip/Finish; replay anytime in **Settings → Filmica Guides**).
+- **Clear press-and-hold animations:** added a circular olive progress ring so holding gestures are unmistakable and never overlap camera icons.
+- **Top-bar Border hold demo:** shows pressing and holding the real top-bar **Border** icon to open the bottom **Border Style** deck (`White · Paper · Instant · 35mm Film`).
+- **Interactive rolling 3D White Balance sphere:** animates smoothly cool → warm → neutral inside the guide — and lets you roll it yourself with your finger.
+- **Gallery drag-to-select showcase:** demonstrates holding a photo and dragging continuously across thumbnails with the **Originals safe** badge.
+
+## Previously in 1.4.4
 
 - **Redesigned Pro Mode & hardware-accurate controls:** clean centered `PRO` header, unobstructed viewfinder, live luminance histogram inside the frame, unclipped readout strip, slim hairline sliders, 45 ms Camera2 coalescing, and full supported shutter speed stops (up to `16 s` on compatible sensors).
 - **Exact Golden Ratio & continuous Golden Spiral:** mathematically accurate φ (`1.618`) grid and smooth continuous Golden Spiral across all aspect ratios in portrait and landscape.
