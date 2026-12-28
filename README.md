@@ -66,7 +66,7 @@ The live viewfinder and the saved photograph are **separate pipelines**. Filmica
 
 ## What’s new in 1.4.5
 
-- **Automatic animated tutorial on 1.4.5:** everyone installing or updating to **1.4.5** is greeted once by the upgraded interactive tutorial with a **Camera | Gallery & Editor** pill switcher (dismiss with Skip/Finish; replay anytime in **Settings → Filmica Guides**).
+- **New Story-style animated tutorial on 1.4.5:** replaces the old text-heavy guide with a full-screen animated **Camera Guide | Gallery & Editor Guide** (story progress bars, non-overlapping header gesture labels, shown once automatically on first launch and replayable anytime in **Settings → Filmica Guides**).
 - **Clear press-and-hold animations:** added a circular olive progress ring so holding gestures are unmistakable and never overlap camera icons.
 - **Top-bar Border hold demo:** shows pressing and holding the real top-bar **Border** icon to open the bottom **Border Style** deck (`White · Paper · Instant · 35mm Film`).
 - **Interactive rolling 3D White Balance sphere:** animates smoothly cool → warm → neutral inside the guide — and lets you roll it yourself with your finger.
